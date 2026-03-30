@@ -1,0 +1,5 @@
+pillow>=10.0
+qrcode[pil]>=7.4
+pyotp>=2.9
+opencv-python>=4.8
+ultralytics>=8.0
